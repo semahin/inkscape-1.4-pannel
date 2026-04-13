@@ -160,6 +160,7 @@ target_sources(inkscape_base PRIVATE
 	dialog/objects.cpp
 	dialog/polar-arrange-tab.cpp
 	dialog/print.cpp
+	dialog/scada-panel.cpp
 	dialog/prototype.cpp
 	dialog/save-image.cpp
 	dialog/selectorsdialog.cpp
@@ -399,6 +400,7 @@ target_sources(inkscape_base PRIVATE
 	dialog/objects.h
 	dialog/polar-arrange-tab.h
 	dialog/print.h
+	dialog/scada-panel.h
 	dialog/prototype.h
 	dialog/save-image.h
 	dialog/selectorsdialog.h
